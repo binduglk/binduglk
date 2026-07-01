@@ -58,16 +58,7 @@
 | 🏥 **AI Health Chatbot** | Symptom-based diagnosis bot with emergency hospital routing logic | Python, Conversational AI |
 | 🏨 **Hotel Management System** | Real-time room booking & staff management via relational DB design | SQL, MySQL, DBMS |
  
----
- 
-### 📈 GitHub Stats
- 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=binduglk&show_icons=true&theme=tokyonight&hide_border=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=binduglk&layout=compact&theme=tokyonight&hide_border=true" height="150"/>
-</p>
----
- 
+
 <p align="center">
   <i>Open to internship & entry-level opportunities in Data Analytics and Business Intelligence</i>
 </p>
