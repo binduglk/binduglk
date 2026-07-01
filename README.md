@@ -1,6 +1,6 @@
 Hi, I'm Bindu K 
 
-I'm a 3rd year Information Science Engineering student at Atria Institute of Technology, Bengaluru, graduating in 2027 with a CGPA of 8.43.
+I'm a Final Year Information Science Engineering student at Atria Institute of Technology, Bengaluru, graduating in 2027 with a CGPA of 8.48.
 
 I love building things — whether it's an AI chatbot, a web tool that evaluates assignments for plagiarism, or a sales dashboard that turns messy data into clear insights. I participated in Smart India Hackathon 2025 and won 1st place at my college tech fest CICADA 2025.
 
